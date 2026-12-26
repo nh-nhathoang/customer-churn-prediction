@@ -10,18 +10,20 @@ A customer counts as **churned** if they bought before 10 September 2011 but not
 - **Logistic regression reaches a test ROC-AUC of 0.80,** against 0.77 for the best simple rule. For active customers, simply counting orders works as well as the model.
 - **Silent does not always mean lost.** 31% of customers silent for 6–12 months bought again in the busy season, against 11% after more than a year. Win-back campaigns should focus on the first group.
 
-![Churn rate by number of orders, days since last purchase, cancellations and region](images/churn_patterns.png)
-
 The model has only been tested on one autumn. All limitations are listed at the end of `main.ipynb`.
 
-## Where to look
+## Project structure
 
-| File | Content |
-|---|---|
-| [`main.ipynb`](main.ipynb) | **Start here:** the full analysis, results and recommendations |
-| [`data_cleaning.ipynb`](data_cleaning.ipynb) | how 1,067,371 raw rows became 794,223 clean ones, and why |
-| [`EDA.ipynb`](EDA.ipynb) | working notebook with the longer exploration; some choices changed later |
-| [`plots.py`](plots.py) | chart functions used in `main.ipynb` |
+```
+customer-churn-prediction/
+├── README.md
+├── online_retail_II.xlsx     # raw data
+├── data_cleaning.ipynb       # step 1: raw data -> cleaned_online_retail.csv
+├── EDA.ipynb                 # step 2: exploration (working notebook)
+├── main.ipynb                # step 3: final analysis, start here
+└── plots.py                  # chart functions for main.ipynb
+
+```
 
 ## How to run
 
